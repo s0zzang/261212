@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "./styles/globals.css" layer(base);
+
+@font-face {
+  font-family: "Blanket";
+  src: url("/fonts/Blanket.otf") format("otf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/PretendardVariable.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.windsong-regular {
+  font-family: "WindSong", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.windsong-medium {
+  font-family: "WindSong", cursive;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@theme {
+  --spacing: 0.4rem;
+  --font-blanket: "Blanket", sans-serif;
+  --font-windsong: "WindSong", cursive;
+}
+
+@keyframes parallax-picture {
+  from {
+    transform: translateY(var(--parallax-distance, 3rem));
+  }
+  to {
+    transform: translateY(calc(var(--parallax-distance, 3rem) * -1));
+  }
+}
+
+.img-picture-parallax {
+  animation: parallax-picture linear both;
+  animation-timeline: view();
+  animation-range: entry 0% exit 100%;
+}
+
+/* Section Letter */
+.sec-letter {
+  background: url(/image/sec02/bg.svg);
+}
