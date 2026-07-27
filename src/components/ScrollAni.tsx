@@ -8,21 +8,21 @@ const IMAGE_SOURCES = [
   "/image/main-03.jpg",
 ];
 
-const DEFAULT_INVITATOR_NAME = "소중한 분께";
+// const DEFAULT_INVITATOR_NAME = "소중한 분께";
 
-const getInvitatorName = () => {
-  const name = new URLSearchParams(window.location.search).get("to")?.trim();
+// const getInvitatorName = () => {
+//   const name = new URLSearchParams(window.location.search).get("to")?.trim();
 
-  if (!name) {
-    return DEFAULT_INVITATOR_NAME;
-  }
+//   if (!name) {
+//     return DEFAULT_INVITATOR_NAME;
+//   }
 
-  return name.endsWith("님") ? name : `${name} 님`;
-};
+//   return name.endsWith("님") ? name : `${name} 님`;
+// };
 
 export const ScrollAni = () => {
   const sectionRef = useRef<HTMLDivElement | null>(null);
-  const invitatorName = getInvitatorName();
+  // const invitatorName = getInvitatorName();
 
   useLayoutEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
