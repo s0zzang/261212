@@ -2,6 +2,13 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## 환경 변수
+
+`.env.example`을 복사해 `.env`를 만들고 값을 채워주세요.
+
+- `VITE_KAKAO_JS_KEY`: Kakao Developers에서 발급받은 JavaScript 키 (Web 플랫폼 도메인 등록 필요)
+- `VITE_ADMIN_PASSWORD`: `/admin` 페이지 접근 비밀번호 (클라이언트 번들에 노출되므로 강력한 보안 수단은 아닙니다)
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh

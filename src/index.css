@@ -33,6 +33,20 @@
   --spacing: 0.4rem;
   --font-blanket: "Blanket", sans-serif;
   --font-windsong: "WindSong", cursive;
+
+  /* Typography scale (root font-size: 10px, so 1rem = 10px) */
+  --text-title: 2rem; /* 20px */
+  --text-lg: 1.8rem; /* 18px */
+  --text-md: 1.6rem; /* 16px */
+  --text-sm: 1.4rem; /* 14px */
+  --text-xs: 1.2rem; /* 12px */
+  --text-subtitle: 1.2rem; /* 12px, tracked uppercase label */
+
+  /* Grayscale */
+  --color-ink: #000;
+  --color-muted: #8c8c8c;
+  --color-faint: #b3b3b3;
+  --color-surface: #e5e5e5;
 }
 
 @keyframes parallax-picture {
@@ -53,4 +67,9 @@
 /* Section Letter */
 .sec-letter {
   background: url(/image/sec02/bg.svg);
+}
+
+/* Gallery modal swiper */
+.swiper-pagination-fraction {
+  color: #fff;
 }
