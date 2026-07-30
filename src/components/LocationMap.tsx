@@ -47,11 +47,11 @@ export function LocationMap({ address }: LocationMapProps) {
 
   if (error) {
     return (
-      <div className="text-sm flex h-80 w-full items-center justify-center bg-surface text-muted">
+      <div className="flex h-60 w-full items-center justify-center bg-gray-300 text-sm text-gray-500">
         지도를 불러오지 못했습니다.
       </div>
     );
   }
 
-  return <div ref={containerRef} className="h-80 w-full bg-surface" />;
+  return <div ref={containerRef} className="bg-surface h-80 w-full" />;
 }

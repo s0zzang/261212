@@ -23,12 +23,18 @@ function InvitePage() {
 
   return (
     <div className="flex flex-col gap-20">
-      {showLanding && <Landing onComplete={() => setShowLanding(false)} />}
+      {showLanding && (
+        <Landing
+          onComplete={() => setShowLanding(false)}
+          guestName={guestName}
+        />
+      )}
 
       {/* <Landing /> */}
       <ScrollAni />
 
       <Letter />
+
       <Message />
 
       <section className="section sec02">

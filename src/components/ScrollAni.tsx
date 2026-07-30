@@ -81,25 +81,22 @@ export const ScrollAni = () => {
           <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5)_0%,transparent_30%),linear-gradient(to_top,rgba(0,0,0,0.5)_0%,transparent_10%)]" />
 
           {/* textbox */}
-          <div className="relative flex h-full flex-col pt-24 pb-20 text-center text-2xl text-white">
-            <h1 className="font-blanket flex flex-col gap-3.5">
+          <div className="relative flex h-full flex-col pt-14 pb-10 text-center text-2xl text-white">
+            <h1 className="font-blanket flex flex-col gap-3">
               <p className="text-xl tracking-wider opacity-80">
-                Seungha Lee &nbsp;&&nbsp; Sojeong Lee
+                Seungha &nbsp;&&nbsp; Sojeong
               </p>
               <p className="font-windsong relative mx-auto w-fit text-5xl font-medium tracking-wider">
-                <span className="absolute top-[0.2em] left-0 h-0.5 w-full -translate-x-[105%] bg-white opacity-50"></span>
+                <span className="border-white-70 absolute top-[0.2em] left-0 h-0.5 w-full -translate-x-[105%] border-t"></span>
                 Wedding Day
-                <span className="absolute right-0 bottom-0 h-1 w-full translate-x-[103%] bg-white opacity-50"></span>
+                <span className="absolute right-0 bottom-0 h-0.5 w-full translate-x-[103%] border-t border-white/70"></span>
               </p>
               <p className="mt-1.5 text-xl tracking-wide opacity-80">
                 2026. 12. 12. SAT. PM. 12:00
               </p>
             </h1>
 
-            <h2 className="mx-auto mt-auto w-30 border-b-2 border-white/70 pt-2 font-medium tracking-widest opacity-80">
-              {/* <span className="font-windsong text-3xl">Dear.</span>{" "}
-              <span className="text-xl">{invitatorName}</span> */}
-            </h2>
+            <h2 className="mx-auto mt-auto w-30 border-b border-white/70"></h2>
           </div>
         </div>
       </div>

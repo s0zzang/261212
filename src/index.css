@@ -12,7 +12,7 @@
 @font-face {
   font-family: "Pretendard";
   src: url("/fonts/PretendardVariable.woff2") format("woff2");
-  font-weight: 400;
+  font-weight: 45 920;
   font-style: normal;
   font-display: swap;
 }
@@ -29,10 +29,24 @@
   font-style: normal;
 }
 
+.anonymous-pro-regular {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.anonymous-pro-bold {
+  font-family: "Anonymous Pro", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
 @theme {
   --spacing: 0.4rem;
   --font-blanket: "Blanket", sans-serif;
   --font-windsong: "WindSong", cursive;
+  --font-pretendard: "Pretendard", sans-serif;
+  --font-anonymous-pro: "Anonymous Pro", monospace;
 
   /* Typography scale (root font-size: 10px, so 1rem = 10px) */
   --text-title: 2rem; /* 20px */
@@ -43,10 +57,10 @@
   --text-subtitle: 1.2rem; /* 12px, tracked uppercase label */
 
   /* Grayscale */
-  --color-ink: #000;
-  --color-muted: #8c8c8c;
-  --color-faint: #b3b3b3;
-  --color-surface: #e5e5e5;
+  --color-black: #000;
+  --color-gray-500: #777;
+  --color-gray-300: #ccc;
+  --color-gray-100: #e1e4e8;
 }
 
 @keyframes parallax-picture {

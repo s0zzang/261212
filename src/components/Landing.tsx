@@ -3,12 +3,13 @@ import gsap from "gsap";
 
 type LandingProps = {
   onComplete: () => void;
+  guestName: string | null;
 };
 
 const START_YEAR = 2018;
 const END_YEAR = 2026;
 
-export const Landing = ({ onComplete }: LandingProps) => {
+export const Landing = ({ onComplete, guestName }: LandingProps) => {
   const barRef = useRef<HTMLDivElement | null>(null);
   const [year, setYear] = useState(START_YEAR);
 
@@ -46,17 +47,32 @@ export const Landing = ({ onComplete }: LandingProps) => {
   }, [onComplete]);
 
   return (
-    <div className="font-blanket fixed inset-0 z-50 flex flex-col bg-black px-14 pt-24 pb-36 text-white">
-      <p className="before:content:'' relative text-5xl leading-[1.4] tracking-widest before:absolute before:top-8 before:right-0 before:block before:h-1 before:w-58 before:border-b before:border-white/70">
-        Wedding <br /> Invitation
-      </p>
+    <div className="font-blanket fixed inset-0 z-50 flex flex-col justify-between bg-black px-10 py-14 text-white">
+      <div className="flex flex-col gap-7">
+        <p className="text-5xl leading-[1.4] tracking-widest">
+          Wedding <br /> Invitation
+        </p>
+        <div className="h-1 w-12 border-t border-white/70"></div>
 
-      <div className="mt-auto flex h-1 w-full items-baseline gap-5 rounded-full">
+        {guestName ? (
+          <div className="font-pretendard flex flex-col gap-1.5 text-sm text-white/90">
+            <p>
+              저희의 결혼식에 <strong className="border-b">{guestName}</strong>
+              님을 초대합니다.
+            </p>
+            <p>
+              소중한 시간 내주시어 약속의 현장에 증인이 되어주신다면 더 없는
+              기쁨으로 간직하겠습니다.
+            </p>
+          </div>
+        ) : (
+          ""
+        )}
+      </div>
+
+      <div className="flex w-full items-baseline gap-5 rounded-full">
         <p className="text-2xl tracking-widest">2017</p>
-        <div
-          ref={barRef}
-          className="h-full w-full rounded-full border-b border-white/70"
-        />
+        <div ref={barRef} className="h-full w-full border-b border-white/70" />
         <p className="text-5xl tracking-widest">{year}</p>
       </div>
     </div>

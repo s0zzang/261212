@@ -33,7 +33,7 @@ export const Account = () => {
     <section className="section sec08">
       <SectionTitle eyebrow="Account" title="마음 전하실 곳" />
 
-      <p className="text-muted mb-9 text-center text-sm">
+      <p className="mb-9 text-center text-sm text-gray-500">
         참석이 어려우신 분들을 위해
         <br />
         계좌번호를 기재하였습니다.
@@ -45,17 +45,15 @@ export const Account = () => {
         {ACCOUNT_GROUPS.map((group) => (
           <div key={group.label}>
             <div className="bg-surface -mx-(--layout-padding) py-3 text-center">
-              <p className="text-md text-ink font-bold">{group.label}</p>
+              <p className="text-sm font-medium">{group.label}</p>
             </div>
 
             <div className="flex flex-col">
               {group.accounts.map((account, index) => (
                 <div key={`${group.label}-${account.name}`}>
                   <div className="flex flex-col gap-1 py-4">
-                    <p className="text-md text-ink font-bold">
-                      {account.name}
-                    </p>
-                    <p className="text-sm text-muted">
+                    <p className="text-sm font-medium">{account.name}</p>
+                    <p className="text-sm text-gray-500">
                       {account.bank} {account.number}
                     </p>
                   </div>

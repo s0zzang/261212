@@ -20,14 +20,14 @@ export const Gallery = () => {
 
   return (
     <section className="section sec06">
-      <SectionTitle eyebrow="Gallery" title="갤러리" />
+      <SectionTitle eyebrow="Gallery" title="웨딩 갤러리" />
 
-      <p className="text-ink mb-4 text-sm">
+      <p className="text-text-gray-500 mb-3 text-xs">
         * 사진을 클릭하시면 더 많은 사진을 볼 수 있습니다.
       </p>
 
       <div
-        className="grid grid-cols-3 gap-y-9"
+        className="grid grid-cols-3 gap-y-6"
         role="button"
         tabIndex={0}
         onClick={() => setIsOpen(true)}
@@ -40,9 +40,9 @@ export const Gallery = () => {
             <img
               src={src}
               alt={`웨딩 사진 ${index + 1}`}
-              className="aspect-square w-full object-cover"
+              className="w-full object-cover"
             />
-            <p className="text-ink text-center text-sm">(0{index + 1})</p>
+            <p className="black mt-2 text-center text-[10px]">(0{index + 1})</p>
           </div>
         ))}
       </div>
