@@ -14,7 +14,7 @@ function AdminPage() {
   const [copied, setCopied] = useState(false);
 
   const inviteUrl = guestName
-    ? `${window.location.origin}/?to=${encodeURIComponent(guestName)}`
+    ? `${import.meta.env.VITE_SITE_URL}/?to=${encodeURIComponent(guestName)}`
     : "";
 
   function handlePasswordSubmit(e: FormEvent) {
