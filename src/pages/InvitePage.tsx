@@ -6,9 +6,16 @@ import { Message } from "../components/Message";
 import Letter from "../components/Letter";
 import { Map } from "../components/Map";
 import { Gallery } from "../components/Gallery";
+import { Guestbook } from "../components/Guestbook";
 import { Account } from "../components/Account";
+import { ClosingNotice } from "../components/ClosingNotice";
+import { isAfterWedding } from "../lib/weddingDate";
 
-function InvitePage() {
+interface InvitePageProps {
+  forceShow?: boolean;
+}
+
+function InvitePage({ forceShow = false }: InvitePageProps) {
   const [showLanding, setShowLanding] = useState(true);
   const [searchParams] = useSearchParams();
   const guestName = searchParams.get("to");
@@ -20,6 +27,10 @@ function InvitePage() {
       document.body.style.overflow = "";
     };
   }, [showLanding]);
+
+  if (isAfterWedding() && !forceShow) {
+    return <ClosingNotice />;
+  }
 
   return (
     <div className="flex flex-col gap-20">
@@ -75,9 +86,7 @@ function InvitePage() {
 
       <Gallery />
 
-      <section className="section sec07">
-        <h2>방명록</h2> 청첩장에 남기실 수 있습니다.
-      </section>
+      <Guestbook />
 
       <Account />
     </div>

@@ -5,6 +5,12 @@ import { openKakaoMap, openNaverMap, openTmap } from "../lib/mapLinks";
 export const Map = () => {
   const VENUE_ADDRESS = "경기 성남시 분당구 대왕판교로644번길 12";
 
+  const NAVIGATION_APPS = [
+    { label: "네이버지도", onClick: () => openNaverMap(VENUE_ADDRESS) },
+    { label: "티맵", onClick: () => openTmap(VENUE_ADDRESS) },
+    { label: "카카오맵", onClick: () => openKakaoMap(VENUE_ADDRESS) },
+  ];
+
   return (
     <section className="section">
       <SectionTitle eyebrow="Location" title="오시는 길" />
@@ -23,27 +29,16 @@ export const Map = () => {
             원하시는 앱을 선택하시면 길안내가 시작됩니다.
           </p>
           <div className="flex gap-2">
-            <button
-              type="button"
-              onClick={() => openNaverMap(VENUE_ADDRESS)}
-              className="bg-surface black flex-1 py-3 text-sm font-bold"
-            >
-              네이버지도
-            </button>
-            <button
-              type="button"
-              onClick={() => openTmap(VENUE_ADDRESS)}
-              className="bg-surface black flex-1 py-3 text-sm font-bold"
-            >
-              티맵
-            </button>
-            <button
-              type="button"
-              onClick={() => openKakaoMap(VENUE_ADDRESS)}
-              className="bg-surface black flex-1 py-3 text-sm font-bold"
-            >
-              카카오맵
-            </button>
+            {NAVIGATION_APPS.map(({ label, onClick }) => (
+              <button
+                key={label}
+                type="button"
+                onClick={onClick}
+                className="flex-1 rounded-sm border-1 border-gray-300 py-3 text-center text-sm font-bold"
+              >
+                {label}
+              </button>
+            ))}
           </div>
         </div>
 

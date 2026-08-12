@@ -7,6 +7,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<InvitePage />} />
+        <Route path="/keep" element={<InvitePage forceShow />} />
         <Route path="/admin" element={<AdminPage />} />
       </Routes>
     </BrowserRouter>

@@ -53,5 +53,5 @@ export function LocationMap({ address }: LocationMapProps) {
     );
   }
 
-  return <div ref={containerRef} className="bg-surface h-80 w-full" />;
+  return <div ref={containerRef} className="bg-surface h-60 w-full" />;
 }

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { SectionTitle } from "./common/SectionTitle";
 
 interface AccountEntry {
@@ -21,14 +22,19 @@ const ACCOUNT_GROUPS: AccountGroup[] = [
   },
   {
     label: "신부측",
-    accounts: [
-      { name: "이건춘", bank: "하나은행", number: "020-0200-0000" },
-      { name: "박효숙", bank: "하나은행", number: "020-0200-0000" },
-    ],
+    accounts: [{ name: "박효숙", bank: "하나은행", number: "020-0200-0000" }],
   },
 ];
 
 export const Account = () => {
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
+
+  async function handleCopy(key: string, number: string) {
+    await navigator.clipboard.writeText(number.replace(/-/g, ""));
+    setCopiedKey(key);
+    setTimeout(() => setCopiedKey((prev) => (prev === key ? null : prev)), 1500);
+  }
+
   return (
     <section className="section sec08">
       <SectionTitle eyebrow="Account" title="마음 전하실 곳" />
@@ -49,19 +55,31 @@ export const Account = () => {
             </div>
 
             <div className="flex flex-col">
-              {group.accounts.map((account, index) => (
-                <div key={`${group.label}-${account.name}`}>
-                  <div className="flex flex-col gap-1 py-4">
-                    <p className="text-sm font-medium">{account.name}</p>
-                    <p className="text-sm text-gray-500">
-                      {account.bank} {account.number}
-                    </p>
+              {group.accounts.map((account, index) => {
+                const key = `${group.label}-${account.name}`;
+                return (
+                  <div key={key}>
+                    <div className="flex items-center justify-between gap-4 py-4">
+                      <div className="flex flex-col gap-1">
+                        <p className="text-sm font-medium">{account.name}</p>
+                        <p className="text-sm text-gray-500">
+                          {account.bank} {account.number}
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => handleCopy(key, account.number)}
+                        className="shrink-0 rounded-sm border-1 border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-600"
+                      >
+                        {copiedKey === key ? "복사됨" : "복사"}
+                      </button>
+                    </div>
+                    {index < group.accounts.length - 1 && (
+                      <hr className="border-surface" />
+                    )}
                   </div>
-                  {index < group.accounts.length - 1 && (
-                    <hr className="border-surface" />
-                  )}
-                </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         ))}
