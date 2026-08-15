@@ -1,6 +1,6 @@
 const Letter = () => {
   return (
-    <section className="sec-letter flex flex-col gap-20 px-4 py-20">
+    <section className="sec-letter -mt-20 flex flex-col gap-20 px-4 py-20">
       <div className="year flex justify-between">
         <img src="/image/sec02/letter_2017.svg" alt="" />
         <img

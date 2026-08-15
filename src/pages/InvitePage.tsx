@@ -48,25 +48,6 @@ function InvitePage({ forceShow = false }: InvitePageProps) {
 
       <Message />
 
-      <section className="section sec02">
-        <div className="fixed-box">9년의 시간이 지난</div>
-        <div className="scroll-box">
-          <div className="img-box">
-            <p>2017.01</p>
-            <img src="/public/image/img.jpg" alt="" />
-          </div>
-          <div className="img-box">
-            <img src="/public/image/img.jpg" alt="" />
-          </div>
-          <div className="img-box">
-            <img src="/public/image/img.jpg" alt="" />
-          </div>
-          <div className="img-box">
-            <img src="/public/image/img.jpg" alt="" />
-          </div>
-        </div>
-      </section>
-
       <section className="section sec03">
         {guestName
           ? `${guestName}님을 초대합니다.`
