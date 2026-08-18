@@ -96,12 +96,8 @@
   animation-range: entry 0% entry 100%;
 }
 
-/* Section Letter */
-.sec-letter {
-  background: url(/image/sec02/bg.svg);
-}
-
 /* Gallery modal swiper */
-.swiper-pagination-fraction {
-  color: #fff;
+.swiper-pagination {
+  color: #fff !important;
+  margin-bottom: 16px;
 }
