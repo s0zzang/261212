@@ -1,9 +1,10 @@
 :root {
+  background: #fff;
   font-size: 10px; /* 1rem = 10px */
   min-width: 320px;
   min-height: 100svh;
 
-  --layout-padding: 1.6rem;
+  --layout-padding: 2rem;
   --border-radius: 0.6rem;
 
   --color-bg: #eeeae6;
@@ -11,11 +12,12 @@
 
   body {
     background: #eeeae6;
-    margin: unset;
+    margin: 0 auto;
+    max-width: 500px;
     color: var(--color-black);
     font-family: "Pretendard", sans-serif;
     font-size: 1.4rem;
-    padding: 0 var(--layout-padding);
+    padding: 0 var(--layout-padding) var(--layout-padding);
   }
 
   html,

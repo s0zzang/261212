@@ -16,8 +16,8 @@ const ACCOUNT_GROUPS: AccountGroup[] = [
   {
     label: "신랑측",
     accounts: [
-      { name: "이건춘", bank: "하나은행", number: "020-0200-0000" },
-      { name: "박효숙", bank: "하나은행", number: "020-0200-0000" },
+      { name: "이재웅", bank: "하나은행", number: "020-0200-0000" },
+      { name: "박미숙", bank: "하나은행", number: "020-0200-0000" },
     ],
   },
   {
@@ -32,7 +32,10 @@ export const Account = () => {
   async function handleCopy(key: string, number: string) {
     await navigator.clipboard.writeText(number.replace(/-/g, ""));
     setCopiedKey(key);
-    setTimeout(() => setCopiedKey((prev) => (prev === key ? null : prev)), 1500);
+    setTimeout(
+      () => setCopiedKey((prev) => (prev === key ? null : prev)),
+      1500,
+    );
   }
 
   return (
@@ -60,8 +63,9 @@ export const Account = () => {
                 return (
                   <div key={key}>
                     <div className="flex items-center justify-between gap-4 py-4">
-                      <div className="flex flex-col gap-1">
+                      <div className="flex gap-4">
                         <p className="text-sm font-medium">{account.name}</p>
+                        {/* <span className="text-gray-400">|</span> */}
                         <p className="text-sm text-gray-500">
                           {account.bank} {account.number}
                         </p>
@@ -69,13 +73,13 @@ export const Account = () => {
                       <button
                         type="button"
                         onClick={() => handleCopy(key, account.number)}
-                        className="shrink-0 rounded-sm border-1 border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-600"
+                        className="shrink-0 rounded-sm border border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-600"
                       >
                         {copiedKey === key ? "복사됨" : "복사"}
                       </button>
                     </div>
                     {index < group.accounts.length - 1 && (
-                      <hr className="border-surface" />
+                      <hr className="border-gray-400" />
                     )}
                   </div>
                 );

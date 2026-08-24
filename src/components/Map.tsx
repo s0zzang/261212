@@ -17,7 +17,7 @@ export const Map = () => {
 
       <div className="flex flex-col gap-8">
         <div className="flex flex-col items-center gap-1 text-center">
-          <p className="black text-lg font-bold">엔씨, 지하 1층 컨벤션 홀</p>
+          <p className="black text-lg font-medium">엔씨, 지하 1층 컨벤션 홀</p>
           <p className="text-sm text-gray-500">{VENUE_ADDRESS}</p>
         </div>
 
@@ -28,13 +28,13 @@ export const Map = () => {
           <p className="text-sm text-gray-500">
             원하시는 앱을 선택하시면 길안내가 시작됩니다.
           </p>
-          <div className="flex gap-2">
+          <div className="mt-2 flex gap-2">
             {NAVIGATION_APPS.map(({ label, onClick }) => (
               <button
                 key={label}
                 type="button"
                 onClick={onClick}
-                className="flex-1 rounded-sm border-1 border-gray-300 py-3 text-center text-sm font-bold"
+                className="flex-1 rounded-sm bg-white py-3 text-center text-xs font-bold"
               >
                 {label}
               </button>
@@ -42,7 +42,7 @@ export const Map = () => {
           </div>
         </div>
 
-        <hr className="border-surface" />
+        <hr className="border-gray-300" />
 
         <div className="flex flex-col gap-2 text-sm">
           <h3 className="font-medium">지하철</h3>

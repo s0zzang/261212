@@ -48,21 +48,6 @@ function InvitePage({ forceShow = false }: InvitePageProps) {
 
       <Message />
 
-      <section className="section sec03">
-        {guestName
-          ? `${guestName}님을 초대합니다.`
-          : "우리의 결혼식에 초대합니다."}
-      </section>
-
-      <section className="section sec04">
-        <h2>날짜</h2>
-        <p>2026</p>
-        <p>토요일 낮 12시</p>
-        캘린더
-        <p>남은 날짜</p>
-        <p>승하, 소정의 결혼식이 1일 남았습니다.</p>
-      </section>
-
       <Map />
 
       <Gallery />

@@ -4,8 +4,8 @@ export const Message = () => {
       <img src="/image/ment/bg.png" alt="" className="w-full" />
 
       <div className="absolute inset-0 z-1 px-8 py-14">
-        <div className="relative flex flex-col gap-1">
-          <p className="font-windsong absolute -top-3 -left-10 rotate-[-15deg] text-5xl text-white/50">
+        <div className="relative flex flex-col gap-1 px-3">
+          <p className="font-windsong absolute -top-3 -left-10 rotate-[-17deg] text-5xl text-white/50">
             Together &nbsp;always
           </p>
 
@@ -32,7 +32,7 @@ export const Message = () => {
           />
         </div>
 
-        <div className="mt-6 text-center text-sm leading-8">
+        <div className="mt-8 text-center text-sm leading-8">
           <p className="leading-[1.6]">
             서로 마주보며 웃었던{" "}
             <strong className="reveal-text font-medium">8년 364일,</strong>

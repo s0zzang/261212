@@ -26,6 +26,7 @@ export const ScrollAni = () => {
 
   useLayoutEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
 
     const ctx = gsap.context(() => {
       const slides = gsap.utils.toArray<HTMLElement>(".main-slide");
@@ -39,7 +40,7 @@ export const ScrollAni = () => {
           trigger: sectionRef.current,
           start: "top top",
           end: `+=${Math.max((slides.length - 1) * 100, 10)}%`,
-          scrub: 0.2,
+          scrub: true,
           pin: true,
         },
       });
@@ -65,9 +66,9 @@ export const ScrollAni = () => {
   }, []);
 
   return (
-    <section className="w-[calc(100% + var(--layout-padding) * 2)] -mx-(--layout-padding) bg-[#baaa8e52]">
+    <section className="w-[calc(100% + var(--layout-padding) * 2)] -mx-(--layout-padding) bg-[#645d4d]">
       <div ref={sectionRef} className="relative">
-        <div className="relative h-screen w-full overflow-hidden">
+        <div className="relative h-[100svh] w-full overflow-hidden">
           {IMAGE_SOURCES.map((src) => (
             <img
               key={src}
@@ -83,7 +84,7 @@ export const ScrollAni = () => {
           {/* textbox */}
           <div className="relative flex h-full flex-col pt-14 pb-10 text-center text-2xl text-white">
             <h1 className="font-blanket flex flex-col gap-3">
-              <p className="text-xl tracking-wider opacity-80">
+              <p className="text-xl tracking-wider uppercase opacity-70">
                 Seungha &nbsp;&&nbsp; Sojeong
               </p>
               <p className="font-windsong relative mx-auto w-fit text-5xl font-medium tracking-wider">
@@ -91,7 +92,7 @@ export const ScrollAni = () => {
                 Wedding Day
                 <span className="absolute right-0 bottom-0 h-0.5 w-full translate-x-[103%] border-t border-white/70"></span>
               </p>
-              <p className="mt-1.5 text-xl tracking-wide opacity-80">
+              <p className="mt-1.5 text-xl tracking-wide opacity-70">
                 2026. 12. 12. SAT. PM. 12:00
               </p>
             </h1>
