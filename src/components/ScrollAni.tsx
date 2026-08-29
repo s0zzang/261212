@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Reveal } from "./common/Reveal";
 
 const IMAGE_SOURCES = [
   "/image/main-01.jpg",
@@ -8,21 +9,8 @@ const IMAGE_SOURCES = [
   "/image/main-03.jpg",
 ];
 
-// const DEFAULT_INVITATOR_NAME = "소중한 분께";
-
-// const getInvitatorName = () => {
-//   const name = new URLSearchParams(window.location.search).get("to")?.trim();
-
-//   if (!name) {
-//     return DEFAULT_INVITATOR_NAME;
-//   }
-
-//   return name.endsWith("님") ? name : `${name} 님`;
-// };
-
 export const ScrollAni = () => {
   const sectionRef = useRef<HTMLDivElement | null>(null);
-  // const invitatorName = getInvitatorName();
 
   useLayoutEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -66,38 +54,50 @@ export const ScrollAni = () => {
   }, []);
 
   return (
-    <section className="w-[calc(100% + var(--layout-padding) * 2)] -mx-(--layout-padding) bg-[#645d4d]">
-      <div ref={sectionRef} className="relative">
-        <div className="relative h-[100svh] w-full overflow-hidden">
+    <section>
+      <div ref={sectionRef} className="flex h-svh flex-col py-20">
+        {/* hero-top */}
+        <div className="font-jost flex flex-col gap-4">
+          <hr className="border-t border-black/15" />
+          <span className="text-subtitle text-right tracking-[0.3em] text-gray-500 uppercase">
+            our wedding day
+          </span>
+        </div>
+
+        {/* hero-photo */}
+        <div className="relative my-6 min-h-0 flex-1 overflow-hidden shadow-xl">
           {IMAGE_SOURCES.map((src) => (
             <img
               key={src}
-              className="main-slide absolute inset-0 h-full w-full object-cover object-[60%_50%]"
+              className="main-slide absolute inset-0 h-full w-full origin-center -translate-x-[5%] scale-110 object-cover object-[50%_70%] contrast-[0.9]"
               src={src}
               alt=""
             />
           ))}
 
-          {/* dim */}
-          <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.5)_0%,transparent_30%),linear-gradient(to_top,rgba(0,0,0,0.5)_0%,transparent_10%)]" />
+          <div className="animate-float pointer-events-none absolute inset-x-0 bottom-5 flex flex-col items-center gap-1 text-white/80">
+            <span className="font-jost text-subtitle tracking-[0.3em] uppercase">
+              Scroll ↓
+            </span>
+          </div>
+        </div>
 
-          {/* textbox */}
-          <div className="relative flex h-full flex-col pt-14 pb-10 text-center text-2xl text-white">
-            <h1 className="font-blanket flex flex-col gap-3">
-              <p className="text-xl tracking-wider uppercase opacity-70">
-                Seungha &nbsp;&&nbsp; Sojeong
-              </p>
-              <p className="font-windsong relative mx-auto w-fit text-5xl font-medium tracking-wider">
-                <span className="border-white-70 absolute top-[0.2em] left-0 h-0.5 w-full -translate-x-[105%] border-t"></span>
-                Wedding Day
-                <span className="absolute right-0 bottom-0 h-0.5 w-full translate-x-[103%] border-t border-white/70"></span>
-              </p>
-              <p className="mt-1.5 text-xl tracking-wide opacity-70">
-                2026. 12. 12. SAT. PM. 12:00
-              </p>
-            </h1>
+        {/* hero-foot */}
+        <div className="flex flex-col gap-4">
+          <p className="flex items-end gap-2 text-[24px] font-medium">
+            이승하
+            <span className="font-windsong mr-1 text-3xl font-normal text-gray-500">
+              and
+            </span>
+            이소정
+          </p>
 
-            <h2 className="mx-auto mt-auto w-30 border-b border-white/70"></h2>
+          <hr className="border-t border-black/15" />
+
+          <div className="font-jost grid grid-cols-3 items-center text-xs text-gray-500 uppercase">
+            <span className="text-left tracking-wider">2026.12.12. Sat</span>
+            <span className="text-center tracking-wider">PM 12:00</span>
+            <span className="text-right tracking-wider">엔씨 컨벤션 홀</span>
           </div>
         </div>
       </div>

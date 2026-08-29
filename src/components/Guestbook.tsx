@@ -5,24 +5,25 @@ export const Guestbook = () => {
     <section className="section sec07">
       <SectionTitle eyebrow="Guestbook" title="방명록" />
 
-      <div className="mb-6 flex flex-col gap-2 text-center text-sm text-gray-500">
+      <div className="flex flex-col gap-6 text-center text-gray-500">
         <p className="">
-          방명록을 따로 마련하는 대신, <br />
-          <strong>청첩장 뒷면</strong>에 메시지를 남길 수 있도록 준비했습니다.
-        </p>
-        <p className="mb-6 text-center text-sm text-gray-500">
-          번거로우시더라도 한 줄 적어주시면, <br />
-          그 정성에 비할 수는 없지만
+          방명록 대신 <strong>청첩장</strong>에 메시지를 남겨주세요.
           <br />
-          추첨을 통해 <strong>작은 선물</strong>을 드리려 합니다.
+          결혼식 당일에 가져와주시면 <br />
+          추첨을 통해 <strong>작은 선물</strong>을 드립니다.
+        </p>
+
+        <img
+          src="/image/guestbook/back.jpg"
+          alt="청첩장 뒷면 방명록 작성 안내"
+          className="w-full"
+        />
+
+        <p className="text-left text-xs">
+          * 작성한 청첩장은 예식장에 마련된 함에 넣어주세요. <br />* 저희가
+          알아볼 수 있는 이름을 남겨주세요.
         </p>
       </div>
-
-      <img
-        src="/image/guestbook/back.jpg"
-        alt="청첩장 뒷면 방명록 작성 안내"
-        className="w-full"
-      />
     </section>
   );
 };

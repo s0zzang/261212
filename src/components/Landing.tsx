@@ -47,7 +47,7 @@ export const Landing = ({ onComplete, guestName }: LandingProps) => {
   }, [onComplete]);
 
   return (
-    <div className="font-blanket fixed inset-0 z-50 flex flex-col justify-between bg-[#000] px-10 py-14 text-white">
+    <div className="font-blanket fixed inset-0 z-50 mx-auto flex max-w-[500px] flex-col justify-between bg-[#000] px-10 py-14 text-white">
       <div className="flex flex-col gap-7">
         <p className="text-5xl leading-[1.4] tracking-widest">
           Wedding <br /> Invitation
@@ -55,7 +55,7 @@ export const Landing = ({ onComplete, guestName }: LandingProps) => {
         <div className="h-1 w-12 border-t border-white/70"></div>
 
         {guestName ? (
-          <div className="font-pretendard flex flex-col gap-1.5 text-sm text-white/90">
+          <div className="font-gowun-batang flex flex-col gap-1.5 text-sm text-white/90">
             <p>
               저희의 결혼식에 <strong className="border-b">{guestName}</strong>
               님을 초대합니다.

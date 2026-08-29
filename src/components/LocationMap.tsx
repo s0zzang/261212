@@ -47,7 +47,7 @@ export function LocationMap({ address }: LocationMapProps) {
 
   if (error) {
     return (
-      <div className="flex h-60 w-full items-center justify-center bg-gray-300 text-sm text-gray-500">
+      <div className="flex h-45 w-full items-center justify-center bg-gray-300 text-sm text-gray-500">
         지도를 불러오지 못했습니다.
       </div>
     );

@@ -22,7 +22,7 @@ export const Gallery = () => {
     <section className="section sec06">
       <SectionTitle eyebrow="Gallery" title="웨딩 갤러리" />
 
-      <p className="text-text-gray-500 mb-3 text-xs">
+      <p className="mb-3 text-xs text-gray-500">
         * 사진을 클릭하시면 더 많은 사진을 볼 수 있습니다.
       </p>
 
@@ -42,7 +42,9 @@ export const Gallery = () => {
               alt={`웨딩 사진 ${index + 1}`}
               className="w-full object-cover"
             />
-            <p className="black mt-2 text-center text-[10px]">(0{index + 1})</p>
+            <p className="black mt-2 text-center text-[9px] tracking-wide">
+              (0{index + 1})
+            </p>
           </div>
         ))}
       </div>
@@ -51,10 +53,24 @@ export const Gallery = () => {
         <div className="fixed inset-0 z-50 bg-black/90">
           <button
             type="button"
-            className="absolute top-6 right-6 z-10 text-lg text-white"
+            aria-label="닫기"
+            className="absolute top-6 right-6 z-10 text-white"
             onClick={() => setOpenIndex(null)}
           >
-            닫기
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M1 1L15 15M15 1L1 15"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+              />
+            </svg>
           </button>
 
           <Swiper
@@ -64,7 +80,7 @@ export const Gallery = () => {
             className="h-full w-full"
           >
             {GALLERY_FULL_IMAGES.map((src, index) => (
-              <SwiperSlide key={src}>
+              <SwiperSlide key={src} className="px-4">
                 <img
                   src={src}
                   alt={`웨딩 사진 ${index + 1}`}

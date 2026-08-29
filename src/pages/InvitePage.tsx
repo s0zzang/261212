@@ -2,13 +2,16 @@ import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Landing } from "../components/Landing";
 import { ScrollAni } from "../components/ScrollAni";
+import { Calendar } from "../components/Calendar";
 import { Message } from "../components/Message";
 import Letter from "../components/Letter";
 import { Map } from "../components/Map";
 import { Gallery } from "../components/Gallery";
 import { Guestbook } from "../components/Guestbook";
 import { Account } from "../components/Account";
+import { Thanks } from "../components/Thanks";
 import { ClosingNotice } from "../components/ClosingNotice";
+import { Reveal } from "../components/common/Reveal";
 import { isAfterWedding } from "../lib/weddingDate";
 
 interface InvitePageProps {
@@ -33,7 +36,7 @@ function InvitePage({ forceShow = false }: InvitePageProps) {
   }
 
   return (
-    <div className="flex flex-col gap-20">
+    <div className="flex flex-col gap-20 pb-20">
       {showLanding && (
         <Landing
           onComplete={() => setShowLanding(false)}
@@ -44,17 +47,37 @@ function InvitePage({ forceShow = false }: InvitePageProps) {
       {/* <Landing /> */}
       <ScrollAni />
 
-      <Letter />
+      <Reveal>
+        <Message />
+      </Reveal>
 
-      <Message />
+      <Reveal>
+        <Calendar />
+      </Reveal>
 
-      <Map />
+      <Reveal>
+        <Map />
+      </Reveal>
 
-      <Gallery />
+      <Reveal>
+        <Letter />
+      </Reveal>
 
-      <Guestbook />
+      <Reveal>
+        <Gallery />
+      </Reveal>
 
-      <Account />
+      <Reveal>
+        <Guestbook />
+      </Reveal>
+
+      <Reveal>
+        <Account />
+      </Reveal>
+
+      <Reveal>
+        <Thanks />
+      </Reveal>
     </div>
   );
 }

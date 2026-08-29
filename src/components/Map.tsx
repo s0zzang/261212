@@ -17,8 +17,10 @@ export const Map = () => {
 
       <div className="flex flex-col gap-8">
         <div className="flex flex-col items-center gap-1 text-center">
-          <p className="black text-lg font-medium">엔씨, 지하 1층 컨벤션 홀</p>
-          <p className="text-sm text-gray-500">{VENUE_ADDRESS}</p>
+          <p className="black text-md font-medium">엔씨, 지하 1층 컨벤션 홀</p>
+          <p className="text-xs tracking-normal text-gray-500">
+            {VENUE_ADDRESS}
+          </p>
         </div>
 
         <LocationMap address={VENUE_ADDRESS} />
@@ -34,7 +36,7 @@ export const Map = () => {
                 key={label}
                 type="button"
                 onClick={onClick}
-                className="flex-1 rounded-sm bg-white py-3 text-center text-xs font-bold"
+                className="flex-1 border border-black/20 bg-white/50 py-2.5 text-center text-xs font-bold"
               >
                 {label}
               </button>
@@ -56,16 +58,14 @@ export const Map = () => {
               신분당선 판교역 1번 출구
             </li>
           </ul>
-          <p className="my-2 text-gray-500">
-            좌회전 후 동안사거리 횡단보도 건너 360m 직진
+          <p className="text-gray-500">
+            * 좌회전 후 동안사거리 횡단보도 건너 360m 직진
           </p>
-          <div>
-            <p>
-              <strong className="font-medium">셔틀버스</strong>{" "}
-              <span className="font-normal text-gray-500">수시 운행</span>
-            </p>
-            <p className="">판교역 1번 출구 앞</p>
-          </div>
+        </div>
+        <hr className="border-gray-300" />
+        <div className="flex flex-col gap-2 text-sm">
+          <h3 className="font-medium">셔틀버스 안내</h3>
+          <p className="text-gray-500">판교역 1번 출구 앞, 수시 운행</p>
         </div>
       </div>
     </section>

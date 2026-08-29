@@ -9,14 +9,6 @@
   font-display: swap;
 }
 
-@font-face {
-  font-family: "Pretendard";
-  src: url("/fonts/PretendardVariable.woff2") format("woff2");
-  font-weight: 45 920;
-  font-style: normal;
-  font-display: swap;
-}
-
 .windsong-regular {
   font-family: "WindSong", cursive;
   font-weight: 400;
@@ -29,15 +21,15 @@
   font-style: normal;
 }
 
-.anonymous-pro-regular {
-  font-family: "Anonymous Pro", monospace;
+.jost-regular {
+  font-family: "Jost", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
 
-.anonymous-pro-bold {
-  font-family: "Anonymous Pro", monospace;
-  font-weight: 700;
+.jost-medium {
+  font-family: "Jost", sans-serif;
+  font-weight: 500;
   font-style: normal;
 }
 
@@ -45,16 +37,20 @@
   --spacing: 0.4rem;
   --font-blanket: "Blanket", sans-serif;
   --font-windsong: "WindSong", cursive;
-  --font-pretendard: "Pretendard", sans-serif;
-  --font-anonymous-pro: "Anonymous Pro", monospace;
+  --font-gowun-batang: "Gowun Batang", serif;
+  --font-jost: "Jost", sans-serif;
 
   /* Typography scale (root font-size: 10px, so 1rem = 10px) */
-  --text-title: 2rem; /* 20px */
-  --text-lg: 1.8rem; /* 18px */
-  --text-md: 1.6rem; /* 16px */
+  --text-title: 1.8rem; /* 18px */
+  --text-lg: 1.6rem; /* 16px */
+  --text-md: 1.5rem; /* 15px */
   --text-sm: 1.4rem; /* 14px */
   --text-xs: 1.2rem; /* 12px */
-  --text-subtitle: 1.2rem; /* 12px, tracked uppercase label */
+  --text-subtitle: 1rem; /* 10px, tracked uppercase label */
+
+  --text-lg--line-height: initial;
+  --text-sm--line-height: initial;
+  --text-xs--line-height: initial;
 
   /* Grayscale */
   --color-black: #000;
@@ -96,8 +92,35 @@
   animation-range: entry 0% entry 100%;
 }
 
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-float {
+  animation: float 2s ease-in-out infinite;
+}
+
 /* Gallery modal swiper */
 .swiper-pagination {
   color: #fff !important;
   margin-bottom: 16px;
+}
+
+.letter-swiper-pagination {
+  position: static !important;
+}
+
+.letter-swiper-pagination .swiper-pagination-bullet {
+  background: rgb(0 0 0 / 0.25);
+  opacity: 1;
+}
+
+.letter-swiper-pagination .swiper-pagination-bullet-active {
+  background: rgb(0 0 0 / 0.7);
 }

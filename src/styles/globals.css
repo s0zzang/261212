@@ -7,15 +7,15 @@
   --layout-padding: 2rem;
   --border-radius: 0.6rem;
 
-  --color-bg: #eeeae6;
+  --color-bg: #f1ece6;
   --color-black: #2a2a2a;
 
   body {
-    background: #eeeae6;
+    background: var(--color-bg);
     margin: 0 auto;
     max-width: 500px;
     color: var(--color-black);
-    font-family: "Pretendard", sans-serif;
+    font-family: "Gowun Batang", serif;
     font-size: 1.4rem;
     padding: 0 var(--layout-padding) var(--layout-padding);
   }
@@ -106,7 +106,7 @@
     vertical-align: baseline;
     box-sizing: border-box;
     letter-spacing: -0.01em;
-    line-height: 1.4;
+    line-height: 1.6;
     word-break: keep-all;
     color: inherit;
   }

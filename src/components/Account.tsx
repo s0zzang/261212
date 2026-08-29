@@ -16,17 +16,21 @@ const ACCOUNT_GROUPS: AccountGroup[] = [
   {
     label: "신랑측",
     accounts: [
-      { name: "이재웅", bank: "하나은행", number: "020-0200-0000" },
-      { name: "박미숙", bank: "하나은행", number: "020-0200-0000" },
+      { name: "박미숙", bank: "농협", number: "221014-56-011541" },
+      { name: "이승하", bank: "카카오뱅크", number: "3333-06-7662994" },
     ],
   },
   {
     label: "신부측",
-    accounts: [{ name: "박효숙", bank: "하나은행", number: "020-0200-0000" }],
+    accounts: [
+      { name: "박효숙", bank: "기업은행", number: "010-4922-3395" },
+      { name: "이소정", bank: "카카오뱅크", number: "3333-05-3854430" },
+    ],
   },
 ];
 
 export const Account = () => {
+  const [openLabels, setOpenLabels] = useState<Set<string>>(new Set());
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   async function handleCopy(key: string, number: string) {
@@ -50,43 +54,77 @@ export const Account = () => {
         너그러운 마음으로 양해 부탁드립니다.
       </p>
 
-      <div className="flex flex-col gap-9">
-        {ACCOUNT_GROUPS.map((group) => (
-          <div key={group.label}>
-            <div className="bg-surface -mx-(--layout-padding) py-3 text-center">
-              <p className="text-sm font-medium">{group.label}</p>
-            </div>
+      <div className="flex flex-col">
+        <hr className="border-gray-300" />
 
-            <div className="flex flex-col">
-              {group.accounts.map((account, index) => {
-                const key = `${group.label}-${account.name}`;
-                return (
-                  <div key={key}>
-                    <div className="flex items-center justify-between gap-4 py-4">
-                      <div className="flex gap-4">
-                        <p className="text-sm font-medium">{account.name}</p>
-                        {/* <span className="text-gray-400">|</span> */}
-                        <p className="text-sm text-gray-500">
-                          {account.bank} {account.number}
-                        </p>
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => handleCopy(key, account.number)}
-                        className="shrink-0 rounded-sm border border-gray-300 px-3 py-1.5 text-xs font-medium text-gray-600"
-                      >
-                        {copiedKey === key ? "복사됨" : "복사"}
-                      </button>
-                    </div>
-                    {index < group.accounts.length - 1 && (
-                      <hr className="border-gray-400" />
-                    )}
+        {ACCOUNT_GROUPS.map((group) => {
+          const isOpen = openLabels.has(group.label);
+
+          function toggleOpen() {
+            setOpenLabels((prev) => {
+              const next = new Set(prev);
+              if (next.has(group.label)) {
+                next.delete(group.label);
+              } else {
+                next.add(group.label);
+              }
+              return next;
+            });
+          }
+
+          return (
+            <div key={group.label}>
+              <button
+                type="button"
+                onClick={toggleOpen}
+                className="flex w-full items-center justify-between py-4"
+              >
+                <span className="text-sm font-medium">{group.label}</span>
+                <span className="text-lg font-light text-gray-400">
+                  {isOpen ? "−" : "+"}
+                </span>
+              </button>
+
+              <div
+                className={`grid transition-[grid-template-rows] duration-300 ease-out ${
+                  isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+                }`}
+              >
+                <div className="overflow-hidden">
+                  <div className="flex flex-col gap-4 pb-5">
+                    {group.accounts.map((account) => {
+                      const key = `${group.label}-${account.name}`;
+                      return (
+                        <div
+                          key={key}
+                          className="flex items-center justify-between gap-4"
+                        >
+                          <div className="flex items-center gap-3">
+                            <p className="text-sm font-medium">
+                              {account.name}
+                            </p>
+                            <p className="text-sm text-gray-500">
+                              {account.bank} {account.number}
+                            </p>
+                          </div>
+                          <button
+                            type="button"
+                            onClick={() => handleCopy(key, account.number)}
+                            className="shrink-0 text-xs tracking-widest text-gray-400 uppercase"
+                          >
+                            {copiedKey === key ? "copied!" : "copy"}
+                          </button>
+                        </div>
+                      );
+                    })}
                   </div>
-                );
-              })}
+                </div>
+              </div>
+
+              <hr className="border-gray-300" />
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     </section>
   );
