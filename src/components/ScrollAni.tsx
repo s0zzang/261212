@@ -96,7 +96,9 @@ export const ScrollAni = () => {
           <div className="font-jost grid grid-cols-3 items-center text-xs text-gray-500 uppercase">
             <span className="text-left tracking-wider">2026.12.12. Sat</span>
             <span className="text-center tracking-wider">PM 12:00</span>
-            <span className="text-right tracking-wider">엔씨 컨벤션 홀</span>
+            <span className="text-right tracking-wider">
+              엔씨, B1 컨벤션 홀
+            </span>
           </div>
         </div>
       </div>
