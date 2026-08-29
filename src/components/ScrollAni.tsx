@@ -1,7 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Reveal } from "./common/Reveal";
 
 const IMAGE_SOURCES = [
   "/image/main-01.jpg",
