@@ -22,26 +22,26 @@ export const Calendar = () => {
 
       <div className="font-jost flex items-end justify-between pt-3">
         <p className="text-5xl font-light tracking-tight">12.12</p>
-        <p className="text-sm tracking-[0.2em] text-gray-300">2026</p>
+        <p className="text-sm tracking-[0.2em] text-gray-200">2026</p>
       </div>
 
-      <p className="font-jost mt-3 text-xs tracking-widest text-gray-500 uppercase">
+      <p className="font-jost mt-3 text-xs tracking-widest text-gray-300 uppercase">
         Saturday 12:00 PM
       </p>
 
       <div className="font-jost mt-9">
-        <div className="grid grid-cols-7 border-b border-black/30 pb-3">
+        <div className="grid grid-cols-7 border-b border-gray-100 pb-3">
           {WEEKDAY_LABELS.map((label, index) => (
             <span
               key={`${label}-${index}`}
-              className="text-subtitle text-center tracking-widest text-gray-500"
+              className="text-subtitle text-center tracking-widest text-gray-300"
             >
               {label}
             </span>
           ))}
         </div>
 
-        <div className="mt-4 flex flex-col gap-3">
+        <div className="mt-3 flex flex-col gap-3">
           {CALENDAR_WEEKS.map((week, weekIndex) => (
             <div key={weekIndex} className="grid grid-cols-7">
               {week.map((day, dayIndex) => (

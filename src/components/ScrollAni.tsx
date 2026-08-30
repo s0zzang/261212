@@ -57,7 +57,7 @@ export const ScrollAni = () => {
       <div ref={sectionRef} className="flex h-svh flex-col py-13">
         {/* hero-top */}
         <div className="font-jost flex flex-col gap-4">
-          <hr className="border-t border-black/15" />
+          <hr className="border-t border-gray-100" />
           <span className="text-subtitle text-right tracking-[0.3em] text-gray-300 uppercase">
             our wedding day
           </span>
@@ -91,7 +91,7 @@ export const ScrollAni = () => {
             이소정
           </p>
 
-          <hr className="border-t border-black/15" />
+          <hr className="border-t border-gray-100" />
 
           <div className="font-jost grid grid-cols-3 items-center text-xs text-gray-300 uppercase">
             <span className="text-left tracking-wider">2026.12.12. Sat</span>

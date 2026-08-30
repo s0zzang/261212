@@ -18,7 +18,7 @@ export const Map = () => {
       <div className="flex flex-col gap-8">
         <div className="flex flex-col items-center gap-1 text-center">
           <p className="black text-md font-medium">엔씨, 지하 1층 컨벤션 홀</p>
-          <p className="text-xs tracking-normal text-gray-500">
+          <p className="text-xs tracking-normal text-gray-300">
             {VENUE_ADDRESS}
           </p>
         </div>
@@ -26,7 +26,7 @@ export const Map = () => {
         <LocationMap address={VENUE_ADDRESS} />
 
         <div className="flex flex-col gap-2">
-          <h3 className="text-sm font-medium">내비게이션</h3>
+          <h3 className="text-sm font-bold">내비게이션</h3>
           <p className="text-sm text-gray-500">
             원하시는 앱을 선택하시면 길안내가 시작됩니다.
           </p>
@@ -44,10 +44,10 @@ export const Map = () => {
           </div>
         </div>
 
-        <hr className="border-gray-300" />
+        <hr className="border-gray-100" />
 
         <div className="flex flex-col gap-2 text-sm">
-          <h3 className="font-medium">지하철</h3>
+          <h3 className="font-bold">지하철</h3>
           <ul className="flex flex-col gap-1 text-gray-500">
             <li className="flex items-center gap-2">
               <span className="aspect-square h-1.5 rounded-full bg-blue-500" />
@@ -62,9 +62,9 @@ export const Map = () => {
             * 좌회전 후 동안사거리 횡단보도 건너 360m 직진
           </p>
         </div>
-        <hr className="border-gray-300" />
+        <hr className="border-gray-100" />
         <div className="flex flex-col gap-2 text-sm">
-          <h3 className="font-medium">셔틀버스 안내</h3>
+          <h3 className="font-bold">셔틀버스 안내</h3>
           <p className="text-gray-500">판교역 1번 출구 앞, 수시 운행</p>
         </div>
       </div>

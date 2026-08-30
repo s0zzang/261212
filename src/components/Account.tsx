@@ -55,7 +55,7 @@ export const Account = () => {
       </p>
 
       <div className="flex flex-col">
-        <hr className="border-gray-300" />
+        <hr className="border-gray-200" />
 
         {ACCOUNT_GROUPS.map((group) => {
           const isOpen = openLabels.has(group.label);
@@ -80,7 +80,7 @@ export const Account = () => {
                 className="flex w-full items-center justify-between py-4"
               >
                 <span className="text-sm">{group.label}</span>
-                <span className="mr-2 text-3xl font-light text-gray-500 opacity-70">
+                <span className="mr-2 text-3xl font-light text-gray-300 opacity-70">
                   {isOpen ? "−" : "+"}
                 </span>
               </button>
@@ -110,7 +110,7 @@ export const Account = () => {
                           <button
                             type="button"
                             onClick={() => handleCopy(key, account.number)}
-                            className="text-subtitle shrink-0 border border-black/20 bg-white/50 px-2 py-1 tracking-widest text-gray-500 uppercase"
+                            className="text-subtitle shrink-0 border border-gray-300 bg-white/50 px-2 py-1 tracking-widest text-gray-500 uppercase"
                           >
                             {copiedKey === key ? "copied!" : "copy"}
                           </button>
@@ -121,7 +121,7 @@ export const Account = () => {
                 </div>
               </div>
 
-              <hr className="border-gray-300" />
+              <hr className="border-gray-200" />
             </div>
           );
         })}
