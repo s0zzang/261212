@@ -26,7 +26,7 @@ export const Gallery = () => {
         * 사진을 클릭하시면 더 많은 사진을 볼 수 있습니다.
       </p>
 
-      <div className="grid grid-cols-3 gap-y-6">
+      <div className="grid grid-cols-3 gap-y-4">
         {GALLERY_IMAGES.map((src, index) => (
           <div
             key={src}

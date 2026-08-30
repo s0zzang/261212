@@ -58,7 +58,7 @@ export const ScrollAni = () => {
         {/* hero-top */}
         <div className="font-jost flex flex-col gap-4">
           <hr className="border-t border-black/15" />
-          <span className="text-subtitle text-right tracking-[0.3em] text-gray-500 uppercase">
+          <span className="text-subtitle text-right tracking-[0.3em] text-gray-300 uppercase">
             our wedding day
           </span>
         </div>
@@ -85,7 +85,7 @@ export const ScrollAni = () => {
         <div className="flex flex-col gap-4">
           <p className="flex items-end gap-2 text-[24px] font-medium">
             이승하
-            <span className="font-windsong mr-1 text-3xl font-normal text-gray-500">
+            <span className="font-windsong mr-1 text-3xl font-normal text-gray-300">
               and
             </span>
             이소정
@@ -93,7 +93,7 @@ export const ScrollAni = () => {
 
           <hr className="border-t border-black/15" />
 
-          <div className="font-jost grid grid-cols-3 items-center text-xs text-gray-500 uppercase">
+          <div className="font-jost grid grid-cols-3 items-center text-xs text-gray-300 uppercase">
             <span className="text-left tracking-wider">2026.12.12. Sat</span>
             <span className="text-center tracking-wider">PM 12:00</span>
             <span className="text-right tracking-wider">

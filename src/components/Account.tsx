@@ -79,8 +79,8 @@ export const Account = () => {
                 onClick={toggleOpen}
                 className="flex w-full items-center justify-between py-4"
               >
-                <span className="text-sm font-medium">{group.label}</span>
-                <span className="text-lg font-light text-gray-400">
+                <span className="text-sm">{group.label}</span>
+                <span className="mr-2 text-3xl font-light text-gray-500 opacity-70">
                   {isOpen ? "−" : "+"}
                 </span>
               </button>
@@ -110,7 +110,7 @@ export const Account = () => {
                           <button
                             type="button"
                             onClick={() => handleCopy(key, account.number)}
-                            className="shrink-0 text-xs tracking-widest text-gray-400 uppercase"
+                            className="text-subtitle shrink-0 border border-black/20 bg-white/50 px-2 py-1 tracking-widest text-gray-500 uppercase"
                           >
                             {copiedKey === key ? "copied!" : "copy"}
                           </button>

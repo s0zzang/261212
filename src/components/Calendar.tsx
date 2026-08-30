@@ -22,7 +22,7 @@ export const Calendar = () => {
 
       <div className="font-jost flex items-end justify-between pt-3">
         <p className="text-5xl font-light tracking-tight">12.12</p>
-        <p className="text-sm tracking-[0.2em] text-gray-500">2026</p>
+        <p className="text-sm tracking-[0.2em] text-gray-300">2026</p>
       </div>
 
       <p className="font-jost mt-3 text-xs tracking-widest text-gray-500 uppercase">
@@ -53,7 +53,7 @@ export const Calendar = () => {
                     <span
                       className={`flex h-8 w-8 items-center justify-center text-xs ${
                         day === WEDDING_DAY
-                          ? "bg-gray-300 font-semibold"
+                          ? "bg-black/5 font-semibold"
                           : "text-gray-700"
                       }`}
                     >
@@ -68,7 +68,7 @@ export const Calendar = () => {
       </div>
 
       <p className="mt-8 text-center text-sm">
-        승하 <span className="font-windsong mr-1.5 text-gray-500">and</span>{" "}
+        승하 <span className="font-windsong mr-1.5 text-gray-300">and</span>{" "}
         소정의 결혼식이 <span className="font-bold">{daysUntilWedding}일</span>{" "}
         남았습니다.
       </p>

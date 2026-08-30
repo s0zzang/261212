@@ -54,9 +54,9 @@
 
   /* Grayscale */
   --color-black: #000;
-  --color-gray-500: #777;
-  --color-gray-300: #ccc;
-  --color-gray-100: #e1e4e8;
+  --color-gray-500: #666;
+  --color-gray-300: #b3b3b3;
+  --color-gray-100: #e3e3e3;
 }
 
 @keyframes parallax-picture {

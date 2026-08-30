@@ -75,7 +75,6 @@ async function getKakao(): Promise<KakaoSdk> {
 
 export async function shareInviteLink(inviteUrl: string, guestName: string) {
   const kakao = await getKakao();
-  const finalInviteUrl = `${inviteUrl}?to=${guestName}`;
 
   kakao.Share.sendDefault({
     objectType: "feed",
@@ -84,16 +83,16 @@ export async function shareInviteLink(inviteUrl: string, guestName: string) {
       description: `일시: 2026년 12월 12일 (토) 낮 12시 \n장소: 엔씨 B1 컨벤션 홀`,
       imageUrl: `${import.meta.env.VITE_SITE_URL}/image/thumbnail.jpg?v=1`,
       link: {
-        mobileWebUrl: finalInviteUrl,
-        webUrl: finalInviteUrl,
+        mobileWebUrl: inviteUrl,
+        webUrl: inviteUrl,
       },
     },
     buttons: [
       {
         title: "청첩장 보기",
         link: {
-          mobileWebUrl: finalInviteUrl,
-          webUrl: finalInviteUrl,
+          mobileWebUrl: inviteUrl,
+          webUrl: inviteUrl,
         },
       },
     ],
