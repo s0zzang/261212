@@ -51,12 +51,12 @@ export const Message = () => {
           <div className="text-sm">
             <hr className="mx-auto my-5 w-20 border-t border-black/15" />
             <p className="flex items-end justify-center">
-              이재웅 · 박미숙
-              <span className="mr-2 ml-1 opacity-80">의 장남</span> 승하
+              이재웅 · 박미숙의 장남
+              <span className="ml-1.5 font-bold">승하</span>
             </p>
             <p className="flex items-end justify-center">
-              이건춘 · 박효숙
-              <span className="mr-2 ml-1 opacity-80">의 장녀</span> 소정
+              이건춘 · 박효숙의 장녀
+              <span className="5 ml-1 font-bold">소정</span>
             </p>
           </div>
         </div>

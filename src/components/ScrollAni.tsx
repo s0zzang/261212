@@ -54,9 +54,9 @@ export const ScrollAni = () => {
 
   return (
     <section>
-      <div ref={sectionRef} className="flex h-svh flex-col py-13">
+      <div ref={sectionRef} className="flex h-svh flex-col py-8">
         {/* hero-top */}
-        <div className="font-jost flex flex-col gap-4">
+        <div className="font-jost flex flex-col gap-3">
           <hr className="border-t border-gray-100" />
           <span className="text-subtitle text-right tracking-[0.3em] text-gray-300 uppercase">
             our wedding day
@@ -64,7 +64,7 @@ export const ScrollAni = () => {
         </div>
 
         {/* hero-photo */}
-        <div className="relative my-6 min-h-0 flex-1 overflow-hidden shadow-xl">
+        <div className="relative my-4 min-h-0 flex-1 overflow-hidden shadow-xl">
           {IMAGE_SOURCES.map((src) => (
             <img
               key={src}
@@ -82,7 +82,7 @@ export const ScrollAni = () => {
         </div>
 
         {/* hero-foot */}
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-2">
           <p className="flex items-end gap-2 text-[24px] font-medium">
             이승하
             <span className="font-windsong mr-1 text-3xl font-normal text-gray-300">

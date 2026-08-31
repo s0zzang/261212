@@ -17,10 +17,8 @@ export const Map = () => {
 
       <div className="flex flex-col gap-8">
         <div className="flex flex-col items-center gap-1 text-center">
-          <p className="black text-md font-medium">엔씨, 지하 1층 컨벤션 홀</p>
-          <p className="text-xs tracking-normal text-gray-300">
-            {VENUE_ADDRESS}
-          </p>
+          <p className="text-md font-medium">엔씨, 지하 1층 컨벤션 홀</p>
+          <p className="text-xs tracking-wide text-gray-300">{VENUE_ADDRESS}</p>
         </div>
 
         <LocationMap address={VENUE_ADDRESS} />
