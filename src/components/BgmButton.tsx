@@ -77,7 +77,7 @@ export const BgmButton = () => {
         type="button"
         aria-label={isPlaying ? "배경음악 끄기" : "배경음악 켜기"}
         aria-pressed={isPlaying}
-        className="pointer-events-auto absolute top-5 right-5 flex size-10 items-center justify-center rounded-full border border-black/10 bg-white/60 text-gray-500 shadow-sm backdrop-blur-sm transition-transform active:scale-95"
+        className="pointer-events-auto absolute top-5 right-5 flex size-7 items-center justify-center rounded-full border border-gray-100 bg-white/30 text-gray-500 backdrop-blur-sm transition-transform active:scale-95"
         onClick={handleToggle}
       >
         <svg

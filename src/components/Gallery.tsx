@@ -54,12 +54,12 @@ export const Gallery = () => {
           <button
             type="button"
             aria-label="닫기"
-            className="absolute top-6 right-6 z-10 text-white"
+            className="absolute top-7 right-7 z-10 text-white"
             onClick={() => setOpenIndex(null)}
           >
             <svg
-              width="16"
-              height="16"
+              width="12"
+              height="12"
               viewBox="0 0 16 16"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"

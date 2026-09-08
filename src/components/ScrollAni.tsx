@@ -45,7 +45,7 @@ export const ScrollAni = () => {
             },
             index - 1,
           )
-          .to(slide, { autoAlpha: 1, duration: 0.5, ease: "none" }, index - 1);
+          .to(slide, { autoAlpha: 1, duration: 0.4, ease: "none" }, index - 1);
       });
     }, sectionRef);
 

@@ -79,7 +79,7 @@ const Letter = () => {
       >
         {LETTER_ENTRIES.map((entry) => (
           <SwiperSlide key={entry.date}>
-            <div className="year rounded-[10px] border border-black/20 bg-white/50 p-5 text-xs">
+            <div className="year rounded-[10px] border border-gray-100 bg-white/50 p-5 text-xs">
               <div className="flex flex-col items-center gap-4">
                 <span className="font-jost rounded-[50%] border border-black/80 px-3 py-px">
                   {entry.date}
