@@ -54,7 +54,7 @@ export const ScrollAni = () => {
 
   return (
     <section>
-      <div ref={sectionRef} className="flex h-svh flex-col py-8">
+      <div ref={sectionRef} className="flex h-svh flex-col py-9">
         {/* hero-top */}
         <div className="font-jost flex flex-col gap-3">
           <hr className="border-t border-gray-100" />

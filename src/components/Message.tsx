@@ -56,7 +56,7 @@ export const Message = () => {
             </p>
             <p className="flex items-end justify-center">
               이건춘 · 박효숙의 장녀
-              <span className="5 ml-1 font-bold">소정</span>
+              <span className="ml-1.5 font-bold">소정</span>
             </p>
           </div>
         </div>
