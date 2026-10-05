@@ -1,9 +1,12 @@
 :root {
-  background: #fff;
+  background: var(--color-bg);
   font-size: 10px; /* 1rem = 10px */
   min-width: 320px;
   min-height: 100svh;
 
+  --layout-width: 480px; /* 우측 콘텐츠 영역 너비 (미디어쿼리 값도 함께 변경) */
+  --layout-max-width: 500px; /* PC(500px 이상)에서 우측 영역 최대 너비 */
+  --layout-right-width: min(50%, var(--layout-max-width));
   --layout-padding: 2rem;
   --border-radius: 0.6rem;
 
@@ -11,13 +14,36 @@
   --color-black: #2a2a2a;
 
   body {
-    background: var(--color-bg);
     margin: 0 auto;
-    max-width: 500px;
+    max-width: var(--layout-width);
     color: var(--color-black);
     font-family: "Gowun Batang", serif;
     font-size: 1.4rem;
     padding: 0 var(--layout-padding) var(--layout-padding);
+
+    @media (min-width: 500px) {
+      display: flex;
+      max-width: none;
+      padding: 0;
+
+      &::before {
+        content: "";
+        position: fixed;
+        position: sticky;
+        top: 0;
+        left: calc(var(--layout-padding) * -1);
+        flex: 1;
+        height: 100vh;
+        background-image: url("/image/gallery/full/10.jpg");
+        background-size: cover;
+        background-position: center;
+      }
+
+      #root {
+        width: var(--layout-right-width);
+        padding: 0 var(--layout-padding);
+      }
+    }
   }
 
   html,

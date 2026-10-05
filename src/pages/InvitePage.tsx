@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Landing } from "../components/Landing";
 import { BgmButton } from "../components/BgmButton";
+import { SideCover } from "../components/SideCover";
 import { ScrollAni } from "../components/ScrollAni";
 import { Calendar } from "../components/Calendar";
 import { Message } from "../components/Message";
@@ -45,6 +46,7 @@ function InvitePage({ forceShow = false }: InvitePageProps) {
         />
       )}
 
+      <SideCover />
       <BgmButton />
 
       {/* <Landing /> */}

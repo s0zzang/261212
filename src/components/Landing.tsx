@@ -47,7 +47,7 @@ export const Landing = ({ onComplete, guestName }: LandingProps) => {
   }, [onComplete]);
 
   return (
-    <div className="font-blanket fixed inset-0 z-50 mx-auto flex max-w-[500px] flex-col justify-between bg-[#000] px-10 py-14 text-white">
+    <div className="font-blanket fixed inset-0 z-50 flex flex-col justify-between bg-[#000] px-10 py-14 text-white">
       <div className="flex flex-col gap-7">
         <p className="text-5xl leading-[1.4] tracking-widest">
           Wedding <br /> Invitation

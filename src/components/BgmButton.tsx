@@ -70,7 +70,7 @@ export const BgmButton = () => {
   };
 
   return (
-    <div className="pointer-events-none fixed top-0 left-1/2 z-40 w-full max-w-[500px] -translate-x-1/2">
+    <div className="pointer-events-none fixed top-0 right-0 z-40 w-full max-w-(--layout-width) min-[500px]:w-(--layout-right-width) min-[500px]:max-w-none">
       <audio ref={audioRef} src={BGM_SRC} loop preload="metadata" />
 
       <button
