@@ -63,7 +63,7 @@ export const Map = () => {
         <hr className="border-gray-100" />
         <div className="flex flex-col gap-2 text-sm">
           <h3 className="font-bold">셔틀버스 안내</h3>
-          <p className="text-gray-500">판교역 1번 출구 앞, 수시 운행</p>
+          <p className="text-gray-500">판교역 4번 출구 앞, 수시 운행</p>
         </div>
       </div>
     </section>
